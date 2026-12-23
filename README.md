@@ -4,7 +4,7 @@ I often type two words and expect a very specific answer. These tiny agent skill
 
 ## Install
 
-**If your assistant can read this private repo**, paste this prompt.
+**If your assistant can read this repo**, paste this prompt.
 
 ```text
 Install all 17 personal skills from the skills/ folder of
